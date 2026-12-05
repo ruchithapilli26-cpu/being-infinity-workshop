@@ -16,3 +16,13 @@
     padding: 4px;
     margin-bottom: 2%;
 }
+#navbar{
+    border-style: solid;
+    text-align: center;
+    background-color: rgb(226, 137, 43);
+    margin-bottom: 2%;
+}
+#navbar a{
+    padding: 10px;
+    text-decoration: none;
+}
